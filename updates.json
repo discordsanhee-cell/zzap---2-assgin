@@ -1,5 +1,5 @@
 {
-  "level": "low",
-  "in": "T-Display 연동을 제거했습니다. 개요의 T-Display 카드와 관련 기능이 없어집니다. XIAO는 1.2.0 그대로입니다.",
-  "title": "ZZap Assistant 2.1.40 T-Display 연동 제거"
+  "level": "mId",
+  "in": "12월 보안 업데이트입니다. 로그인 처리와 장치 통신 보안을 개선했습니다. Waveshare를 쓰는 경우 새 Waveshare 펌웨어를 USB로 설치하기 전까지 연결되지 않습니다.",
+  "title": "ZZap Assistant 2.1.41 12월 보안 업데이트"
 }
