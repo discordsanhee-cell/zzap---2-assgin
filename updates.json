@@ -1,5 +1,5 @@
 {
-  "level": "mId",
-  "in": "12월 보안 업데이트입니다. 로그인 처리와 장치 통신 보안을 개선했습니다. Waveshare를 쓰는 경우 새 Waveshare 펌웨어를 USB로 설치하기 전까지 연결되지 않습니다.",
-  "title": "ZZap Assistant 2.1.41 12월 보안 업데이트"
+  "level": "low",
+  "in": "Waveshare 무선 업데이트를 추가했습니다. 12월 보안 업데이트(2.1.41)도 포함합니다. Waveshare는 새 펌웨어를 USB로 설치해야 연결됩니다.",
+  "title": "ZZap Assistant 2.1.42 Waveshare 무선 업데이트"
 }
