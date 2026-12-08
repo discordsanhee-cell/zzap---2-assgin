@@ -1,5 +1,5 @@
 {
   "level": "low",
-  "in": "Waveshare 무선 업데이트를 추가했습니다. 12월 보안 업데이트(2.1.41)도 포함합니다. Waveshare는 새 펌웨어를 USB로 설치해야 연결됩니다.",
-  "title": "ZZap Assistant 2.1.42 Waveshare 무선 업데이트"
+  "in": "ESP32 웹 플래셔 메뉴를 추가했습니다. XIAO 1.2.1은 영상 전송 속도 측정값을 보고합니다.",
+  "title": "ZZap Assistant 2.1.44 ESP32 웹 플래셔"
 }
